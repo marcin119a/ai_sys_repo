@@ -1,0 +1,8 @@
+openai
+openai-agents
+mcp
+httpx
+pydantic
+pydantic-settings
+fastmcp
+psutil
